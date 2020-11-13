@@ -21,7 +21,9 @@ __Note__: Here we assume that we want to read the first value of a column called
    constr="server=localhost;port=3306;uid=root;password=rootpassword;database =test;SslMode=none"
    routine_array.Add(-1)
    ```
-   The script uses a .Net assembly (`MySql.Data`), which is already available with this software, to connect to a mysql database. The script itself only defines the required `import` statements and the _connection string_. It does not actually connect to the database. It is recommended to avoid long connections to the database to avoid locking the resource. This script also sets the initial value for the input data (will only be there before the first cycle).
+   The script uses a `.Net assembly` (`MySql.Data`), which is already available with this software, to connect to a mysql database. The script itself only defines the required `import` statements and the _connection string_. It does not actually connect to the database. This script also sets the initial value for the input data (will only be there before the first cycle).
+
+   __Warning__: It is recommended to avoid long connections to the database to prevent locking the resource for a long period. Therefore, it is advised not to open a connection to the database in the __Initialization Script__
 
 #### Step 2: Set the Repetitive Script
 
@@ -36,13 +38,13 @@ __Note__: Here we assume that we want to read the first value of a column called
   values = []
 
   while r.Read():
-     values.append(r ["col1"])
+     values.append(r["col1"])
 
   r.Close()
   db.Close()
   routine_array[0] = values[0]
   ```
-  This script is executed once per cycle, and it opens a connection to the database, queries the top 1 vlaue stored in the column `test.test.col1`, and stores it in a local array called _values_. After closing the used resources the first element of the `routine_array` is updated with the read value.
+  This script is executed once per cycle, and it opens a connection to the database, queries the top 1 value stored in the column `test.test.col1`, and stores it in a local array called _values_. After closing the used resources the first element of the `routine_array` is updated with the read value.
 * Check the script for validity
 * Click on _OK_
 
@@ -60,8 +62,8 @@ __Note__: Here we assume that we want to read the first value of a column called
 #### Step 4: Start the experiment
 
 * Start the experiment
-* Look at the variable `var1`: its value should not correspond to the value of the first occurrence of the `test.test.col1` column.
-* Change the value of the first occurrence of the `test.test.col1` column manaully.
+* Look at the variable `var1`: its value should now correspond to the value of the first occurrence of the `test.test.col1` column.
+* Change the value of the first occurrence of the `test.test.col1` column manually.
 * Observe how the new value is captured by the `var1` dynamic variable.
 
 _WARNING:_
