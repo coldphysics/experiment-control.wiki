@@ -66,5 +66,5 @@ __Note__: Here we assume that we want to read the first value of a column called
 * Change the value of the first occurrence of the `test.test.col1` column manually.
 * Observe how the new value is captured by the `var1` dynamic variable.
 
-_WARNING:_
+__WARNING:__
 A connection to the database is established every cycle. If the cycle is very short this might cause delays in the beginning of the next cycle.
