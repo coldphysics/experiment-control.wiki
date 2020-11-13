@@ -21,8 +21,11 @@ __Note__: Here we assume that we want to read the first value of a column called
    constr="server=localhost;port=3306;uid=root;password=rootpassword;database =test;SslMode=none"
    routine_array.Add(-1)
    ```
-   The script uses a .Net assembly (`MySql.Data`), which is already available with this software, to connect to a mysql database. The script itself only defines the required `import` statements and the _connection string_. It does not actually connect to the database. It is recommended to avoid long connections to the database to avoid locking the resource.
-* Set the following script as the __Repetitive Script__:
+   The script uses a .Net assembly (`MySql.Data`), which is already available with this software, to connect to a mysql database. The script itself only defines the required `import` statements and the _connection string_. It does not actually connect to the database. It is recommended to avoid long connections to the database to avoid locking the resource. This script also sets the initial value for the input data (will only be there before the first cycle).
+
+#### Step 2: Set the Repetitive Script
+
+* While on the same window, set the following script as the __Repetitive Script__:
   ```python
   db = MySqlConnection (constr)
   db.Open()
@@ -40,3 +43,26 @@ __Note__: Here we assume that we want to read the first value of a column called
   routine_array[0] = values[0]
   ```
   This script is executed once per cycle, and it opens a connection to the database, queries the top 1 vlaue stored in the column `test.test.col1`, and stores it in a local array called _values_. After closing the used resources the first element of the `routine_array` is updated with the read value.
+* Check the script for validity
+* Click on _OK_
+
+#### Step 3: Create a dynamic variable that uses the input data
+
+* Open the __Variables__ window
+* Create a new dynamic variable, e.g., with the name `var1`
+* Set the variable's script to:
+  ```python
+  val = routine_array[0]
+  ```
+* Click outside the script editing cell
+* The variable's value should be now `-1` (the initial value we set in step 1)
+
+#### Step 4: Start the experiment
+
+* Start the experiment
+* Look at the variable `var1`: its value should not correspond to the value of the first occurrence of the `test.test.col1` column.
+* Change the value of the first occurrence of the `test.test.col1` column manaully.
+* Observe how the new value is captured by the `var1` dynamic variable.
+
+_WARNING:_
+A connection to the database is established every cycle. If the cycle is very short this might cause delays in the beginning of the next cycle.
