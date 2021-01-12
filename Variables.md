@@ -52,9 +52,9 @@ To make a new dynamic variable, click the Add Dynamic button in the bottom.
 
 TODO
 
-###Footer
+### Footer
 Three buttons are available: Evaluate, Iterator, Check Usage.
-
+* Check Usage will highlight the variables which are used for calculation of Dynamic Variables
 TODO
 
 ## Using variables from variable window for outputs
