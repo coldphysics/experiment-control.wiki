@@ -1,3 +1,5 @@
+TODO: Screen shots to illustrate.
+
 The ColdPhysics Experiment Control offer the option to define variables which can be used in and outside of the experiment control software.
 
 Variables are defined in the variable window, and are characterized by a name. Other parts of the control software can access these variables, and if the experiment software saves to a database, the variables can be accessed through the database.
@@ -18,6 +20,9 @@ The static variables can be ordered into folders. Folders are created by right c
 
 Folders are sorted alphabetically, and variables are sorted alphabetically within their folders.
 
+
+To make a new static variable, click the Add Static button in the bottom.
+
 ### Iterators
 Iterator-variables are iterated when the experiment is iterating. 
 
@@ -26,6 +31,8 @@ For iterator values one needs to define a start value, a stop value, and a step 
 The Curr.-value shows the value currently taken by the variable.
 
 Iterator-variables are sorted alphabetically.
+
+To make a new iterator variable, click the Add Iterator button in the bottom.
 
 ### Dynamic variables
 Variables in the Dynamic category are shown with a value and a text field where snips of python 2 code can be used to define the variable value.
@@ -39,13 +46,19 @@ It is possible to refer to other variables in any category. The dynamic variable
 
 Dynamic variables can be reordered by right clicking and selecting Move Up/Down OR by clicking in the name-field and pressing cntrl+up/down-arrow.
 
+To make a new dynamic variable, click the Add Dynamic button in the bottom.
 
 **Example of use:**
 
 TODO
 
-## Using variables from variable window for outputs
+###Footer
+Three buttons are available: Evaluate, Iterator, Check Usage.
+
 TODO
+
+## Using variables from variable window for outputs
+Variables from the variable window can be imported in the other control GUI windows. In the windows which control analog cards it is possible to fetch variables for both the time and the value. In the windows used to control digital cards the times can be variables
 
 ## Saving variables to a database
 TODO See [[Saving-to-Database]]
