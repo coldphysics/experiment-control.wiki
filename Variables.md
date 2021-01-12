@@ -35,7 +35,7 @@ The text field comes with the numpy package.
 
 In the text field one needs to define a parameter called `val`. The value of `val` is used as the value of the variable.
 
-It is possible to refer to other variables in any category. The dynamic variables are read in the order they are shown. Therefore, the definition of a dynamic variable 'B' can only call a dynamic variable 'A' **if 'A' appear before 'B'**.
+It is possible to refer to other variables in any category. The dynamic variables are read in the order they are shown. Therefore, the definition of a dynamic variable 'B' can only call a dynamic variable 'A' **if 'A' appears before 'B'**.
 
 Dynamic variables can be reordered by right clicking and selecting Move Up/Down OR by clicking in the name-field and pressing cntrl+up/down-arrow.
 
