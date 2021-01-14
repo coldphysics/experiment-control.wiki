@@ -14,14 +14,14 @@ The main window shows the variables. The variables are separated into three cate
 Variables can be moved from one category to another by right-clicking and selecting the category it should move to. 
 
 ### Static variables
-These variables are hard-coded to a given value. 
+These variables are hard-coded to a given value set by the user.
 
 The static variables can be ordered into folders. Folders are created by right clicking on a variable and selecting Move to Group > Create New Group.
 
 Folders are sorted alphabetically, and variables are sorted alphabetically within their folders.
 
 
-To make a new static variable, click the Add Static button in the bottom.
+To make a new static variable, click the Add Static button in the bottom. To delete a static variable, right click and select the delete-option.
 
 ### Iterators
 Iterator-variables are iterated when the experiment is iterating. 
@@ -32,7 +32,7 @@ The Curr.-value shows the value currently taken by the variable.
 
 Iterator-variables are sorted alphabetically.
 
-To make a new iterator variable, click the Add Iterator button in the bottom.
+To make a new iterator variable, click the Add Iterator button in the bottom. To delete an iterator variable, right click and select the delete-option.
 
 ### Dynamic variables
 Variables in the Dynamic category are shown with a value and a text field where snips of python 2 code can be used to define the variable value.
@@ -46,7 +46,7 @@ It is possible to refer to other variables in any category. The dynamic variable
 
 Dynamic variables can be reordered by right clicking and selecting Move Up/Down OR by clicking in the name-field and pressing cntrl+up/down-arrow.
 
-To make a new dynamic variable, click the Add Dynamic button in the bottom.
+To make a new dynamic variable, click the Add Dynamic button in the bottom. To delete a dynamic variable, right click and select the delete-option.
 
 **Example of use:**
 
