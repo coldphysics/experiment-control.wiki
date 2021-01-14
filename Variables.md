@@ -4,7 +4,7 @@ The ColdPhysics Experiment Control offer the option to define variables which ca
 
 Variables are defined in the variable window, and are characterized by a name. Other parts of the control software can access these variables, and if the experiment software saves to a database, the variables can be accessed through the database.
 
-## Variable window 
+# Variable window 
 The variable window consists of a header, a main body showing the variables, and a footer.
 
 The header contains the option to select other control windows. The footer shows options which can be applied to the variable window (Evaluate, Iterate, Check usage)
@@ -57,8 +57,8 @@ Three buttons are available: Evaluate, Iterator, Check Usage.
 * Check Usage will highlight the variables which are used for calculation of Dynamic Variables
 TODO
 
-## Using variables from variable window for outputs
+# Using variables from variable window for outputs
 Variables from the variable window can be imported in the other control GUI windows. In the windows which control analog cards it is possible to fetch variables for both the time and the value. In the windows used to control digital cards the times can be variables
 
-## Saving variables to a database
+# Saving variables to a database
 TODO See [[Saving-to-Database]]
