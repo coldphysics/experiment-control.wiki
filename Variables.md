@@ -60,5 +60,5 @@ TODO
 # Using variables from variable window for outputs
 Variables from the variable window can be imported in the other control GUI windows. In the windows which control analog cards it is possible to fetch variables for both the time and the value. In the windows used to control digital cards the times can be variables
 
-# Saving variables to a database
+# Using variables from variable window outside of computer control
 TODO See [[Saving-to-Database]]
