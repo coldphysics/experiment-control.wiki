@@ -30,7 +30,9 @@ For iterator values one needs to define a start value, a stop value, and a step 
 
 The Curr.-value shows the value currently taken by the variable.
 
-Iterator-variables are sorted alphabetically.
+Iterator-variables are sorted in the order they are turned into iterator values. The order can be changed by 
+* right clicking the iterator variable name
+* clicking in the iterator variable name field and pressing cntrl+up/down-arrows.
 
 To make a new iterator variable, click the Add Iterator button in the bottom. To delete an iterator variable, right click and select the delete-option.
 
@@ -39,6 +41,7 @@ Variables in the Dynamic category are shown with a value and a text field where 
 
 The text field comes with the numpy package.
 **Be aware of the Python 2 division!**
+
 
 In the text field one needs to define a parameter called `val`. The value of `val` is used as the value of the variable.
 
