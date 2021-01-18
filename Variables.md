@@ -61,7 +61,13 @@ Three buttons are available: Evaluate, Iterator, Check Usage.
 TODO
 
 # Using variables from variable window for outputs
-Variables from the variable window can be imported in the other control GUI windows. In the windows which control analog cards it is possible to fetch variables for both the time and the value. In the windows used to control digital cards the times can be variables
+Variables from the variable window can be imported in the other control GUI windows. 
+
+In the windows which control analog cards it is possible to fetch variables for both the time and the value. 
+
+In the windows used to control digital cards the times can be variables
+
+To use a variable value as an analogue output or a time, right click in the value/time-field and select the category of the variable of interest (Static, Iterator, or Dynamic). For static variables one needs to pick the folder, while the dynamic variables and iterators have can be scrolled through. The Dynamic variables and the iterator are ordered in the same order as they are shown in the variable window.
 
 # Using variables from variable window outside of computer control
 TODO See [[Saving-to-Database]]
