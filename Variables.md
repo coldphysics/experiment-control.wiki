@@ -67,7 +67,7 @@ Variables from the variable window can be imported (read-only) in the other cont
 
 * In the windows used to control digital cards the times can be variables
 
-* To use a variable value as an analogue output or a time, right click in the value/time-field and select the category of the variable of interest (Static, Iterator, or Dynamic). For static variables one needs to pick the folder, while the dynamic variables and iterators have can be scrolled through. The Dynamic variables and the iterator are ordered in the same order as they are shown in the variable window.
+**Hint: ** _To use a variable value as an analogue output or a time, right click in the value/time-field and select the category of the variable of interest (Static, Iterator, or Dynamic). For static variables one needs to pick the folder, while the dynamic variables and iterators have can be scrolled through. The Dynamic variables and the iterator are ordered in the same order as they are shown in the variable window._
 
 * In Calibration scripts applied to analog channels TODO add link.
 
